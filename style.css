@@ -1,0 +1,447 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #26262b;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+/* Currency animation */
+#money-container {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.money {
+    position: absolute;
+    top: -60px;
+    color: #052dba;
+    font-size: 25px;
+    font-weight: bold;
+    opacity: .25;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+/* HEADER */
+header {
+    background: #323336;
+    color: white;
+    min-height: 80px;
+    padding: 12px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* FACEBOOK STYLE PROFILE LOGO */
+.logo {
+    height: 52px;
+    width: 52px;
+    border-radius: 70%;
+    border: 3px solid #1877f2;
+    object-fit: cover;
+    background: white;
+    padding: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #f5a900;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    border: none;
+    padding: 13px 25px;
+    background: #f5a900;
+    color: #101820;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .3s;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: #1877f2;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+/* HOME HERO */
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,.85),
+        rgba(0,0,0,.25)),
+        url("../images/construction1.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 60px);
+    line-height: 1.15;
+    margin: 15px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.tagline,
+.section-heading span {
+    color: #e9a300;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* SECTION HEADINGS */
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin-top: 8px;
+}
+
+/* SERVICES */
+.services {
+    padding: 75px 7%;
+}
+
+.service-grid,
+.values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+    position: relative;
+    z-index: 2;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+}
+
+.service-card h3 {
+    margin: 12px 0;
+}
+
+.service-icon {
+    font-size: 45px;
+}
+
+/* HOME ABOUT */
+.home-about,
+.about-section {
+    padding: 75px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.home-about h2,
+.about-section h2 {
+    font-size: 35px;
+    margin: 12px 0;
+}
+
+.home-about img,
+.about-section img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 45px;
+}
+
+/* CTA */
+.cta {
+    padding: 70px 20px;
+    background: #0c08ec;
+    text-align: center;
+    color: white;
+}
+
+.cta h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.cta p {
+    margin-bottom: 20px;
+}
+/* video */
+.vid{
+    max-width: 1400px;
+}
+
+/* FOOTER */
+footer {
+    background: #080e14;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* INNER PAGE BANNER */
+.page-banner {
+    padding: 85px 20px;
+    text-align: center;
+    color: rgb(212, 210, 230);
+    background:
+        linear-gradient(rgba(6, 25, 114, 0.8), rgba(243, 243, 243, 0.7)),
+        url("../images/construction2.jpg") center/cover;
+}
+.letter{
+    color:black;
+}
+.page-banner h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+/* ABOUT */
+.about-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.about-section p {
+    margin-bottom: 15px;
+}
+
+.values {
+    padding: 20px 7% 75px;
+}
+
+/* GALLERY */
+.gallery-section {
+    padding: 70px 7%;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.gallery-item {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
+    position: relative;
+    z-index: 2;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: .4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-caption {
+    padding: 20px;
+}
+
+/* CONTACT */
+.contact-section {
+    padding: 70px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+}
+
+.contact-info h2 {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.contact-detail {
+    margin-top: 30px;
+}
+
+.contact-detail h3 {
+    color: #fcf9f4;
+}
+
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0,0,0,.1);
+    position: relative;
+    z-index: 2;
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    margin: 12px 0 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font: inherit;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #1877f2;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.whatsapp-submit {
+    width: 100%;
+    margin: 20px 0 0;
+    background: #25D366;
+    color: white;
+    font-size: 15px;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .service-grid,
+    .values,
+    .gallery-grid,
+    .home-about,
+    .about-section,
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .page-banner h1 {
+        font-size: 32px;
+    }
+
+    .gallery-item img {
+        height: 240px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    .money {
+        display: none;
+    }
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
