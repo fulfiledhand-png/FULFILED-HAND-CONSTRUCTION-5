@@ -136,6 +136,24 @@ nav a.active {
     color: white;
 }
 
+button {
+    background-color: #25D366;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #128C7E;
+    transform: scale(1.05);
+}
+
+
 .hero-content {
     max-width: 700px;
 }
