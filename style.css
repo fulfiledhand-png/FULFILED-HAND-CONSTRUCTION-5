@@ -7,6 +7,10 @@
 html {
     scroll-behavior: smooth;
 }
+.nnn{
+    width:10px;
+    border-radius:30px;
+}
 
 body {
     font-family: Arial, sans-serif;
