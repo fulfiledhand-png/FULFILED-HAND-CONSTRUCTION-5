@@ -100,7 +100,7 @@ nav a.active {
     border: none;
     padding: 13px 25px;
     background: #f5a900;
-    color: #101820;
+    color: green;
     font-weight: bold;
     border-radius: 5px;
     text-decoration: none;
@@ -111,7 +111,7 @@ nav a.active {
 
 .btn:hover {
     background: #1877f2;
-    color: white;
+    color: green;
     transform: translateY(-3px);
 }
 
