@@ -1,28 +1,36 @@
 
+const whatsappNumber = "2348012345678";
 
-// YOUR WHATSAPP BUSINESS NUMBER
-// Replace this with your number.
-// Include country code 234, without the + sign.
-
-const whatsappNumber = "+234 9020788286";
-
-// Function to open WhatsApp
+// Open WhatsApp with a message
 function orderOnWhatsApp(productName = "") {
 
-    let message;
+    let message = productName
+        ? `Hello Apex Structure Company, I want to know more about ${productName}.`
+        : "Hello Apex Structure Company, I want to make an enquiry or place an order.";
 
-    if (productName) {
-        message = `Hello! I am interested in construction  services ${productName}. Please provide more information.`;
-    } else {
-        message = "Hello! I visited your website and I would like you to help me build something . Please tell me more.";
-    }
+    const whatsappLink =
+        `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 
-    // Encode the message
-    const encodedMessage = encodeURIComponent(message);
-
-    // Create WhatsApp URL
-    const whatsappURL = `https://wa.me/${whatsappNumber= +234 9020788286}?text=${encodedMessage}`;
-
-    // Open WhatsApp
-    window.open(whatsappURL, "_blank");
+    window.open(whatsappLink, "_blank");
 }
+
+// Make all WhatsApp buttons work
+document.addEventListener("DOMContentLoaded", function () {
+
+    document.querySelectorAll(".whatsapp-btn").forEach(button => {
+
+        button.addEventListener("click", function () {
+
+            const message = button.dataset.message ||
+                "Hello Apex Structure Company, I want to make an enquiry.";
+
+            window.open(
+                `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`,
+                "_blank"
+            );
+
+        });
+
+    });
+
+});
