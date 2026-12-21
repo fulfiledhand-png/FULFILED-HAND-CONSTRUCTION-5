@@ -1,5 +1,5 @@
 
-const whatsappNumber = "2348012345678";
+const whatsappNumber = "+2349020788286";
 
 // Open WhatsApp with a message
 function orderOnWhatsApp(productName = "") {
