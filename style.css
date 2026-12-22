@@ -96,6 +96,26 @@ nav a:hover,
 nav a.active {
     color: #f5a900;
 }
+.popup-image {
+    display: none;
+    animation: popUp 0.5s ease-in-out;
+}
+
+.popup-image.show {
+    display: block;
+}
+
+@keyframes popUp {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
 
 /* BUTTONS */
 .btn {
