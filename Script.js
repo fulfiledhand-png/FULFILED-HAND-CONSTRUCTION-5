@@ -1,3 +1,17 @@
+const image = document.querySelector(".popup-image");
+
+function showImage() {
+    image.classList.add("show");
+
+    // Show image for 10 seconds
+    setTimeout(() => {
+        image.classList.remove("show");
+
+        // Wait 3 seconds before showing again
+        setTimeout(showImage, 3000);
+
+    }, 10000);
+}
 
 const whatsappNumber = "+2349020788286";
 
@@ -13,20 +27,7 @@ function orderOnWhatsApp(productName = "") {
 
     window.open(whatsappLink, "_blank");
 }
-const image = document.querySelector(".popup-image");
 
-function showImage() {
-    image.classList.add("show");
-
-    // Show image for 10 seconds
-    setTimeout(() => {
-        image.classList.remove("show");
-
-        // Wait 3 seconds before showing again
-        setTimeout(showImage, 3000);
-
-    }, 10000);
-}
 
 // Start the animation
 showImage();
